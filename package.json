@@ -1,0 +1,23 @@
+{
+  "name": "xhs-writing-workbench-showcase",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5183 --strictPort",
+    "api": "node server/index.mjs",
+    "build": "vite build",
+    "test": "node --test tests/draft-safety.test.mjs tests/request-security.test.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 5185 --strictPort",
+    "demo:init": "node scripts/init-demo.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
+  }
+}
+
