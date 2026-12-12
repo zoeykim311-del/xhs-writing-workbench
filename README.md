@@ -4,6 +4,20 @@
 
 XHS Writing Workbench helps original creators collect ideas, continue unfinished drafts, and prepare a publishable version while keeping the original text intact. This public Showcase contains source code and fictional demo data only.
 
+## Product Demo
+
+### Writing Desk · 灵感写作台
+
+集中管理原创草稿、内容标签与发布进度。
+
+![Writing Desk](docs/screenshots/writing-desk.png)
+
+### Publish Workspace · 发布工作区
+
+保留原稿，通过 AI 辅助整理独立的发布版本。
+
+![Publish Workspace](docs/screenshots/publish-workspace.png)
+
 ## 产品背景
 
 这个项目来自作者真实的长期写作需求。作者喜欢亲自写作，也会在小红书发布原创内容。随着内容积累，灵感、阅读摘录、旧文章和未完成的草稿逐渐分散；查找、整理、排版和发布需要重复劳动。工作台把这些内容集中管理，让每个想法有地方保存，让未完成的文章能够继续写，也方便回顾长期积累。
@@ -62,10 +76,6 @@ npm test
 npm run build
 npm audit
 ```
-
-## 截图
-
-截图计划存放在 `docs/screenshots/`：首页、素材库、草稿编辑、发布工作区。只使用虚构数据，并在公开前检查姓名、账号、正文、路径和浏览器标签。若目录为空，表示尚未加入经过审核的截图。
 
 ## Development & Validation
 
