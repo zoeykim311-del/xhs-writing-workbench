@@ -60,13 +60,22 @@ npm run dev
 
 请先完成 `demo:init` 再启动 API，否则 API 可能先创建空数据库。打开 http://127.0.0.1:5183/ 。`demo:init` 只在数据库不存在时创建 `data/showcase.sqlite`，重复运行会拒绝覆盖。演示库、SQLite WAL/SHM、`dist/` 和 `node_modules/` 都不应提交。数据库仅位于本项目的 `data/` 下。请不要在公开仓库中加入自己的真实文章或导出文件。
 
+### Windows Quick Launch
+
+首次完成依赖安装及演示数据库初始化后，
+可尝试双击 `start_showcase.cmd` 启动本地服务。
+
+一键启动脚本目前尚未完成 Windows 实机验证，
+如遇问题，请使用上述手动启动方式。
+
 ## 项目结构
 
 - `src/`：React 页面、编辑器、发布工作区及本地 API 客户端。
 - `server/`：本地 HTTP API、SQLite schema 和记录安全校验。
 - `scripts/init-demo.mjs`：从零生成虚构素材与草稿。
 - `tests/`：草稿保护和 API 来源校验测试。
-- `docs/screenshots/`：仅展示虚构数据的产品截图（审核完成后纳入）。
+- `docs/screenshots/`：使用虚构演示数据的产品截图。
+- `start_showcase.cmd`：Windows 一键启动脚本。
 - `data/`：运行时演示数据库；被 Git 忽略，不属于公开源码。
 
 ## 测试与构建
