@@ -6,19 +6,7 @@ XHS Writing Workbench helps original creators collect ideas, continue unfinished
 
 ## Product Demo
 
-### Writing Desk · 灵感写作台
-
-集中管理原创草稿、内容标签与发布进度。
-
-![Writing Desk](docs/screenshots/writing-desk.png)
-
-### Publish Workspace · 发布工作区
-
-保留原稿，通过 AI 辅助整理独立的发布版本。
-
-![Publish Workspace](docs/screenshots/publish-workspace.png)
-
-### Dashboard · 首页总览
+### Dashboard · 首页
 
 查看素材、草稿与发布进度的整体积累。
 
@@ -30,11 +18,23 @@ XHS Writing Workbench helps original creators collect ideas, continue unfinished
 
 ![Material Library](docs/screenshots/material-library.png)
 
-### Writing Calendar · 写作日历
+### Writing Desk · 灵感写作台
 
-按日期回顾持续写作与内容积累。
+集中管理原创草稿、内容标签与发布进度。
+
+![Writing Desk](docs/screenshots/writing-desk.png)
+
+### Reminders · 更新督促
+
+通过更新日历回顾持续写作与内容积累。
 
 ![Writing Calendar](docs/screenshots/writing-calendar.png)
+
+### Publish Workspace · 发布工作区
+
+保留原稿，通过 AI 辅助整理独立的发布版本。
+
+![Publish Workspace](docs/screenshots/publish-workspace.png)
 
 ## 产品背景
 
