@@ -18,6 +18,24 @@ XHS Writing Workbench helps original creators collect ideas, continue unfinished
 
 ![Publish Workspace](docs/screenshots/publish-workspace.png)
 
+### Dashboard · 首页总览
+
+查看素材、草稿与发布进度的整体积累。
+
+![Dashboard](docs/screenshots/dashboard.png)
+
+### Material Library · 素材库
+
+记录灵感、来源与标签，通过搜索和话题筛选找回内容。
+
+![Material Library](docs/screenshots/material-library.png)
+
+### Writing Calendar · 写作日历
+
+按日期回顾持续写作与内容积累。
+
+![Writing Calendar](docs/screenshots/writing-calendar.png)
+
 ## 产品背景
 
 这个项目来自作者真实的长期写作需求。作者喜欢亲自写作，也会在小红书发布原创内容。随着内容积累，灵感、阅读摘录、旧文章和未完成的草稿逐渐分散；查找、整理、排版和发布需要重复劳动。工作台把这些内容集中管理，让每个想法有地方保存，让未完成的文章能够继续写，也方便回顾长期积累。
@@ -104,4 +122,4 @@ npm audit
 
 ## 许可
 
-尚未选择开源许可。发布前由项目所有者决定是否添加 `LICENSE`；目前保留全部权利。
+本项目采用 [MIT License](LICENSE) 开源。你可以自由使用、修改和分发本项目，包括用于商业用途，只需保留原始版权与许可声明。
